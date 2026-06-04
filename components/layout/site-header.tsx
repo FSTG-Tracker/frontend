@@ -1,7 +1,5 @@
-import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 import { SidebarTrigger } from "@/components/ui/sidebar"
-
 
 import {
   Breadcrumb,
@@ -14,7 +12,16 @@ import {
 
 import { MoroccoTime } from "@/components/ui/morocco-time"
 
-export function SiteHeader() {
+interface BreadcrumbItemType {
+  label: string
+  href?: string
+}
+
+interface SiteHeaderProps {
+  breadcrumbs?: BreadcrumbItemType[]
+}
+
+export function SiteHeader({ breadcrumbs = [{ label: "Dashboard", href: "/admin/dashboard" }] }: SiteHeaderProps) {
   return (
     <header className="flex h-16 shrink-0 items-center justify-between border-b px-4 transition-[width,height] ease-linear group-has-data-[collapsible=icon]/sidebar-wrapper:h-12">
       {/* LEFT SIDE */}
@@ -28,15 +35,25 @@ export function SiteHeader() {
 
         <Breadcrumb>
           <BreadcrumbList>
-            <BreadcrumbItem className="hidden md:block">
-              <BreadcrumbLink href="#">Dashboard</BreadcrumbLink>
-            </BreadcrumbItem>
-
-            <BreadcrumbSeparator className="hidden md:block" />
-
-            <BreadcrumbItem>
-              <BreadcrumbPage>Documents</BreadcrumbPage>
-            </BreadcrumbItem>
+            {breadcrumbs.map((item, index) => {
+              const isLast = index === breadcrumbs.length - 1
+              return (
+                <span key={item.label} className="contents">
+                  {index > 0 && (
+                    <BreadcrumbSeparator className="hidden md:block" />
+                  )}
+                  <BreadcrumbItem className={isLast ? "" : "hidden md:block"}>
+                    {isLast ? (
+                      <BreadcrumbPage>{item.label}</BreadcrumbPage>
+                    ) : (
+                      <BreadcrumbLink href={item.href || "#"}>
+                        {item.label}
+                      </BreadcrumbLink>
+                    )}
+                  </BreadcrumbItem>
+                </span>
+              )
+            })}
           </BreadcrumbList>
         </Breadcrumb>
       </div>

@@ -1,0 +1,145 @@
+[
+  {
+    "id": "1",
+    "fullName": "Ahmed Alami",
+    "gender": "Masculin",
+    "birthDate": "2002-05-15",
+    "cin": "AB123456",
+    "cne": "G123456789",
+    "email": "ahmed.alami@uca.ac.ma",
+    "phone": "0601020304",
+    "filiere": "CS 1"
+  },
+  {
+    "id": "2",
+    "fullName": "Fatima Zahra Bennani",
+    "gender": "Féminin",
+    "birthDate": "2001-11-20",
+    "cin": "CD654321",
+    "cne": "K987654321",
+    "email": "fatima.bennani@uca.ac.ma",
+    "phone": "0611223344",
+    "filiere": "DWD 1"
+  },
+  {
+    "id": "3",
+    "fullName": "Yassine Mansouri",
+    "gender": "Masculin",
+    "birthDate": "2003-02-10",
+    "cin": "EF112233",
+    "cne": "D556677889",
+    "email": "yassine.mansouri@uca.ac.ma",
+    "phone": "0622334455",
+    "filiere": "GC 2"
+  },
+  {
+    "id": "4",
+    "fullName": "Salma El Idrissi",
+    "gender": "Féminin",
+    "birthDate": "2002-08-03",
+    "cin": "GH445566",
+    "cne": "R334455667",
+    "email": "salma.elidrissi@uca.ac.ma",
+    "phone": "0633445566",
+    "filiere": "CS 2"
+  },
+  {
+    "id": "5",
+    "fullName": "Omar Tazi",
+    "gender": "Masculin",
+    "birthDate": "2001-03-22",
+    "cin": "IJ778899",
+    "cne": "M112233445",
+    "email": "omar.tazi@uca.ac.ma",
+    "phone": "0644556677",
+    "filiere": "DWD 2"
+  },
+  {
+    "id": "6",
+    "fullName": "Khadija Amrani",
+    "gender": "Féminin",
+    "birthDate": "2003-01-14",
+    "cin": "KL990011",
+    "cne": "S778899001",
+    "email": "khadija.amrani@uca.ac.ma",
+    "phone": "0655667788",
+    "filiere": "GC 1"
+  },
+  {
+    "id": "7",
+    "fullName": "Rachid Bouazza",
+    "gender": "Masculin",
+    "birthDate": "2002-12-05",
+    "cin": "MN223344",
+    "cne": "L445566778",
+    "email": "rachid.bouazza@uca.ac.ma",
+    "phone": "0666778899",
+    "filiere": "CS 1"
+  },
+  {
+    "id": "8",
+    "fullName": "Hajar Ouazzani",
+    "gender": "Féminin",
+    "birthDate": "2001-07-19",
+    "cin": "OP556677",
+    "cne": "T667788990",
+    "email": "hajar.ouazzani@uca.ac.ma",
+    "phone": "0677889900",
+    "filiere": "DWD 1"
+  },
+  {
+    "id": "9",
+    "fullName": "Amine Berrada",
+    "gender": "Masculin",
+    "birthDate": "2003-04-28",
+    "cin": "QR889900",
+    "cne": "N889900112",
+    "email": "amine.berrada@uca.ac.ma",
+    "phone": "0688990011",
+    "filiere": "GC 2"
+  },
+  {
+    "id": "10",
+    "fullName": "Nora Chraibi",
+    "gender": "Féminin",
+    "birthDate": "2002-09-11",
+    "cin": "ST112244",
+    "cne": "P990011223",
+    "email": "nora.chraibi@uca.ac.ma",
+    "phone": "0699001122",
+    "filiere": "CS 2"
+  },
+  {
+    "id": "11",
+    "fullName": "Mehdi Fassi",
+    "gender": "Masculin",
+    "birthDate": "2001-06-30",
+    "cin": "UV334455",
+    "cne": "Q112233556",
+    "email": "mehdi.fassi@uca.ac.ma",
+    "phone": "0610112233",
+    "filiere": "DWD 2"
+  },
+  {
+    "id": "12",
+    "fullName": "Imane Lahlou",
+    "gender": "Féminin",
+    "birthDate": "2003-11-02",
+    "cin": "WX667788",
+    "cne": "U334455668",
+    "email": "imane.lahlou@uca.ac.ma",
+    "phone": "0621223344",
+    "filiere": "GC 1"
+  },
+  {
+    "id": "13",
+    "fullName": "Zakaria Senhaji",
+    "gender": "Masculin",
+    "birthDate": "2002-02-17",
+    "cin": "YZ990012",
+    "cne": "V556677880",
+    "email": "zakaria.senhaji@uca.ac.ma",
+    "phone": "0632334455",
+    "filiere": "CS 1"
+  }
+]

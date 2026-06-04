@@ -40,17 +40,17 @@ const data = {
   navMain: [
     {
       title: "Dashboard",
-      url: "dashboard",
+      url: "/admin/dashboard",
       icon: <LayoutDashboardIcon />,
     },
     {
       title: "Analytics",
-      url: "test",
+      url: "/admin/analytics",
       icon: <ChartBarIcon />,
     },
     {
       title: "Users",
-      url: "users",
+      url: "/admin/users",
       icon: <UsersIcon />,
     },
   ],

@@ -1,5 +1,6 @@
 "use client"
 
+import { usePathname } from "next/navigation"
 import { ChevronRight } from "lucide-react"
 import { MoreHorizontal } from "lucide-react"
 
@@ -39,6 +40,14 @@ export function NavManagement({
     }[]
   }[]
 }) {
+  const pathname = usePathname()
+
+  const isActive = (url: string) =>
+    url !== "#" && (pathname === url || pathname.startsWith(url + "/"))
+
+  const hasActiveChild = (children?: { name: string; url: string; items?: { name: string; url: string }[] }[]) =>
+    children?.some((c) => isActive(c.url) || c.items?.some((l) => isActive(l.url))) ?? false
+
   return (
     <SidebarGroup>
       <SidebarGroupLabel>Gestion</SidebarGroupLabel>
@@ -48,6 +57,7 @@ export function NavManagement({
             <Collapsible
               key={`${item.name}-${index}`}
               asChild
+              defaultOpen={hasActiveChild(item.items)}
               className="group/subcollapsible"
             >
               <SidebarMenuItem>
@@ -78,7 +88,7 @@ export function NavManagement({
                               <SidebarMenuSub>
                                 {subItem.items?.map((leafItem, leafIndex) => (
                                   <SidebarMenuSubItem key={`${leafItem.name}-${leafIndex}`}>
-                                    <SidebarMenuSubButton asChild>
+                                    <SidebarMenuSubButton asChild data-active={isActive(leafItem.url)}>
                                       <a href={leafItem.url}>
                                         <span>{leafItem.name}</span>
                                       </a>
@@ -91,7 +101,7 @@ export function NavManagement({
                         </Collapsible>
                       ) : (
                         <SidebarMenuSubItem key={`${subItem.name}-${subIndex}`}>
-                          <SidebarMenuSubButton asChild>
+                          <SidebarMenuSubButton asChild data-active={isActive(subItem.url)}>
                             <a href={subItem.url}>
                               <span>{subItem.name}</span>
                             </a>
