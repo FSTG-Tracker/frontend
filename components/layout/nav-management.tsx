@@ -19,7 +19,7 @@ import {
   SidebarMenuSubItem,
 } from "@/components/ui/sidebar"
 
-const hasChildren = (items?: { name: string; url: string; items?: any[] }[]) =>
+const hasChildren = (items?: { name: string; url: string; items?: unknown[] }[]) =>
   Array.isArray(items) && items.length > 0
 
 export function NavManagement({
@@ -43,10 +43,10 @@ export function NavManagement({
     <SidebarGroup>
       <SidebarGroupLabel>Gestion</SidebarGroupLabel>
       <SidebarMenu>
-        {items.map((item) =>
+        {items.map((item, index) =>
           hasChildren(item.items) ? (
             <Collapsible
-              key={item.name}
+              key={`${item.name}-${index}`}
               asChild
               className="group/subcollapsible"
             >
@@ -60,10 +60,10 @@ export function NavManagement({
                 </CollapsibleTrigger>
                 <CollapsibleContent>
                   <SidebarMenuSub>
-                    {item.items?.map((subItem) =>
+                    {item.items?.map((subItem, subIndex) =>
                       hasChildren(subItem.items) ? (
                         <Collapsible
-                          key={subItem.name}
+                          key={`${subItem.name}-${subIndex}`}
                           asChild
                           className="group/collapsible"
                         >
@@ -76,8 +76,8 @@ export function NavManagement({
                             </CollapsibleTrigger>
                             <CollapsibleContent>
                               <SidebarMenuSub>
-                                {subItem.items?.map((leafItem) => (
-                                  <SidebarMenuSubItem key={leafItem.name}>
+                                {subItem.items?.map((leafItem, leafIndex) => (
+                                  <SidebarMenuSubItem key={`${leafItem.name}-${leafIndex}`}>
                                     <SidebarMenuSubButton asChild>
                                       <a href={leafItem.url}>
                                         <span>{leafItem.name}</span>
@@ -90,7 +90,7 @@ export function NavManagement({
                           </SidebarMenuSubItem>
                         </Collapsible>
                       ) : (
-                        <SidebarMenuSubItem key={subItem.name}>
+                        <SidebarMenuSubItem key={`${subItem.name}-${subIndex}`}>
                           <SidebarMenuSubButton asChild>
                             <a href={subItem.url}>
                               <span>{subItem.name}</span>
@@ -104,7 +104,7 @@ export function NavManagement({
               </SidebarMenuItem>
             </Collapsible>
           ) : (
-            <SidebarMenuItem key={item.name}>
+            <SidebarMenuItem key={`${item.name}-${index}`}>
               <SidebarMenuButton asChild tooltip={item.name}>
                 <a href={item.url}>
                   {item.icon}
